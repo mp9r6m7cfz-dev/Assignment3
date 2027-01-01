@@ -229,7 +229,7 @@ The following section can be used to showcase genuine evidence from the webinar 
 
 ### Webinar Session
 
-![Industry Talk 3.0 Webinar](images/webinar-session.png)
+![Industry Talk 3.0 Webinar](image/webinar-session.png)
 
 *Figure 1: Screenshot of the Industry Talk 3.0 webinar session.*
 
