@@ -236,6 +236,9 @@ The following section can be used to showcase genuine evidence from the webinar 
 ### AeroPod Concept
 
 ![AeroPod Concept](images/aeropod-system.png)
+![AeroPod Concept](images/aeropod-system2.png)
+![AeroPod Concept](images/aeropod-system3.png)
+
 
 *Figure 2: AeroPod urban precision farming concept, as presented during the webinar.*
 
