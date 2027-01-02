@@ -270,6 +270,12 @@ Overall, this learning experience encouraged me to continue developing my techni
 
 <div align="center">
 
+ ## 📄 Final Assignment Report
+
+The completed PDF version of this assignment is available below.
+
+📥 [Download Final Assignment 3 – IoT in Action (PDF)](Assignment3.pdf)
+
 **Thank you for visiting my learning portfolio!**
 
 *Learning • Exploring • Building • Improving*
